@@ -16,7 +16,7 @@ From factory floors, garages and textile mills to social connection and AI agent
 
 ## Systems for people
 
-- [Social Beings](https://github.com/jvsojashansingh-max/social-beings-case-study) — an event-first, trust-first product hypothesis built around verified people, circles, continuity and safety-aware AI actions.
+- [Social Beings](https://github.com/jvsojashansingh-max/social-beings-case-study) — a product exploration asking how small real-world events, trust signals and thoughtful follow-up could help relationships continue after people meet.
 
 ## Systems for intelligence
 
